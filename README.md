@@ -21,7 +21,7 @@ uv run main.py
 
 ## 🧮 Training 
 
-### Tải và giải nén dữ liệu huấn luyện ( Tập dữ liệu TinyStories ):
+### Tải, giải nén dữ liệu huấn luyện ( Tập dữ liệu TinyStories ):
 ```bash
 mkdir -p data
 
