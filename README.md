@@ -1,7 +1,5 @@
 # justin-GPT
 
----
-
 # Quick Start
 
 ## Khởi tạo môi trường ảo với `uv`: 
